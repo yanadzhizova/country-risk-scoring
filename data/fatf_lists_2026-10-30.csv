@@ -1,0 +1,22 @@
+iso_code,jurisdiction,fatf_list,call_type
+PRK,Democratic People's Republic of Korea,black,countermeasures
+IRN,Iran,black,countermeasures
+MMR,Myanmar,black,enhanced due diligence
+AGO,Angola,grey,increased monitoring
+BOL,Bolivia,grey,increased monitoring
+BIH,Bosnia and Herzegovina,grey,increased monitoring
+CMR,Cameroon,grey,increased monitoring
+HTI,Haiti,grey,increased monitoring
+IRQ,Iraq,grey,increased monitoring
+KEN,Kenya,grey,increased monitoring
+KWT,Kuwait,grey,increased monitoring
+LAO,Lao PDR,grey,increased monitoring
+LBN,Lebanon,grey,increased monitoring
+NPL,Nepal,grey,increased monitoring
+PNG,Papua New Guinea,grey,increased monitoring
+SSD,South Sudan,grey,increased monitoring
+SYR,Syria,grey,increased monitoring
+VEN,Venezuela,grey,increased monitoring
+VNM,Vietnam,grey,increased monitoring
+VGB,Virgin Islands (UK),grey,increased monitoring
+YEM,Yemen,grey,increased monitoring
